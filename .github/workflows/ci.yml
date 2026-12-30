@@ -58,7 +58,7 @@ jobs:
     timeout-minutes: 2
     env:
       PACKAGE_PATH: package
-    permission:
+    permissions:
       id-token: write  # enable GitHub OIDC token issuance for this job
 
     steps:
