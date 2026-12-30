@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.3.0
+## 1.3.0 (2026-12-30)
 
 - Add .NET 11 support, drop support for .NET 8
 - Bump minimum Microsoft.AspNetCore.DataProtection to 10.0.13 to address CVE-2026-40372 and CVE-2026-70162
